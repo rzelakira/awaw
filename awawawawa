@@ -307,7 +307,7 @@ State.EggsList = {
 }
 
 State.MutationsList = {
-    "None", "Golden", "Diamond", "Electirc", "Fire", "Dino", "Snow", "Halloween",
+    "None", "Golden", "Diamond", "Electirc", "Fire", "Dino", "Snow", "Halloween", "Thanksgiving", "Valentines", "SweetHome", "Slime", "Stellar", "Flowers", "Christmas", 
 }
 
 State.RedeemCodes = {
